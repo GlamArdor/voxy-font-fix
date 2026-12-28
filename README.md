@@ -1,5 +1,7 @@
 # Voxy Font Fix
 
+[![Support me on Boosty](https://img.shields.io/badge/Support_me-Boosty-F15F2C?logo=boosty&logoColor=white)](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voxy-font-fix)
+
 A client-side Fabric mod for Minecraft 1.21.8 and 26.3 that fixes the broken text you get when Voxy is
 installed: letters that disappear after a resource pack load, or come back as a block of coloured
 noise. Cyrillic suffers the most, and reloading the pack fixes it only sometimes. Nothing is ever
@@ -121,3 +123,9 @@ the driver holds something else.
 ## Licence
 
 LGPL-3.0-or-later.
+
+## Links
+
+This mod is free. If you like it, [support me on Boosty](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voxy-font-fix): it helps me keep making new ones. My Figura avatars live there too.
+
+[Boosty](https://boosty.to/glam_ardor?utm_source=git&utm_medium=readme&utm_campaign=voxy-font-fix) · [Modrinth](https://modrinth.com/user/Glam_Ardor) · [GitHub](https://github.com/GlamArdor) · [Codeberg](https://codeberg.org/Glam_Ardor) · [Discord](https://discord.com/users/276416041188458499)
